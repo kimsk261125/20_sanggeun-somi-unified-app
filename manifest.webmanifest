@@ -1,1 +1,1 @@
-{"name":"20. 상근이와 소미의 통합앱","short_name":"20 통합앱","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#080c21","theme_color":"#090d24","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name":"20. 상근이와 소미의 통합앱","short_name":"20 통합앱","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#080c21","theme_color":"#090d24","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
